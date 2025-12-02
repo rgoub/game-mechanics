@@ -1,0 +1,4 @@
+repository "game-mechanics/game-mechanics@5773939090652@cloud"
+  path "/"
+    br "/main"
+    co "/main"
